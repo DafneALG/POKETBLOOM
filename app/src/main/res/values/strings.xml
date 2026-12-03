@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">PokéBloom</string>
+    <string name="titulo_pokedex">PokéBloom</string>
+    <string name="subtitulo_cargando">Conectando con WikiDex…</string>
+    <plurals name="subtitulo_total"><item quantity="one">%d Pokémon en la Pokédex Nacional</item><item quantity="other">%d Pokémon en la Pokédex Nacional</item></plurals>
+    <string name="accion_recargar">Actualizar catálogo</string>
+    <string name="hint_busqueda">Nombre o número nacional</string>
+    <string name="ayuda_busqueda">Busca por nombre, parte del nombre o número</string>
+    <string name="accion_buscar">Buscar Pokémon</string>
+    <string name="error_busqueda_vacia">Escribe un nombre o número para buscar</string>
+    <string name="error_sin_coincidencias">No hay Pokémon que coincidan con «%1$s»</string>
+    <string name="ayuda_coincidencia">Coincidencia %1$d de %2$d · pulsa Buscar para avanzar</string>
+    <string name="titulo_spinner">Explorar la Pokédex</string>
+    <string name="descripcion_spinner">Filtra una generación o un tipo para descubrir especies</string>
+    <string name="spinner_marcador">Selecciona un Pokémon</string>
+    <string name="formato_seleccion">%1$s · %2$s</string>
+    <string name="accion_ver_ficha">Ver ficha completa</string>
+    <string name="estado_cargando">Descargando Pokémon desde WikiDex…</string>
+    <string name="estado_listo">Lista lista: %1$d Pokémon</string>
+    <string name="error_sin_conexion">Sin Internet: consulta los Pokémon guardados cuando estén disponibles.</string>
+    <string name="error_carga">No se pudo actualizar: %1$s</string>
+    <string name="accion_reintentar">Volver a intentar</string>
+    <string name="creditos_wikidex">Datos e imágenes: WikiDex (wikidex.net) · CC BY-SA 3.0</string>
+    <string name="descripcion_imagen">Imagen del Pokémon seleccionado</string>
+    <string name="ficha_cargando">Consultando información en WikiDex…</string>
+    <string name="ficha_sin_descripcion">No se encontró descripción disponible.</string>
+    <string name="ficha_error">Error al consultar la ficha: %1$s</string>
+    <string name="ficha_como_cerrar">Toca fuera de la ficha para cerrarla</string>
+    <string name="accion_abrir_wikidex">WikiDex</string>
+    <string name="error_sin_navegador">No existe un navegador para abrir WikiDex.</string>
+</resources>

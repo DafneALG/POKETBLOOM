@@ -1,0 +1,8 @@
+<resources>
+    <color name="app_canvas">#FFF8FE</color>
+    <color name="brand_primary">#8957B3</color>
+    <color name="brand_soft">#F2E6FF</color>
+    <color name="brand_secondary">#DD689E</color>
+    <color name="brand_card">#FFFFFF</color>
+    <color name="brand_text">#332547</color>
+</resources>

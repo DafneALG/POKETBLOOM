@@ -1,0 +1,10 @@
+CÓMO PUBLICAR ESTE PROYECTO DE Alcántara González Ruth Dafne
+
+1. Descomprime el ZIP.
+2. Crea un repositorio PÚBLICO en la cuenta https://github.com/DafneALG.
+3. En GitHub pulsa Add file > Upload files.
+4. Arrastra las carpetas y archivos que están DENTRO de Pokedex_Bloom_Ruth_Dafne, de forma que en la RAÍZ del repositorio queden app/, gradle/, build.gradle.kts, settings.gradle.kts y README.md.
+5. Confirma la carga con Commit changes.
+6. Antes de entregar, abre el proyecto en Android Studio para comprobar que compila. Completa el grupo y sube las capturas reales del emulador a docs/evidencias/.
+
+AVISO TÉCNICO: El ZIP contiene gradle/wrapper/gradle-wrapper.properties pero no incluye gradle-wrapper.jar. Android Studio puede usar su integración Gradle; si solicita el wrapper JAR, genera el wrapper en un entorno con Gradle instalado. No afirmamos haber compilado un APK aquí.

@@ -1,0 +1,8 @@
+{
+  "name": "Alcántara González Ruth Dafne",
+  "xml_count": 20,
+  "java_count": 7,
+  "unresolved_refs": {},
+  "critical_ids_found": 19,
+  "status": "VALIDACIÓN ESTÁTICA CORRECTA; falta compilar en Android Studio"
+}
